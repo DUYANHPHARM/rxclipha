@@ -781,7 +781,7 @@ export default function Interaction() {
                     size={18}
                   />
 
-                  Phân tích tương tác
+                  Phân tích
 
                 </button>
 

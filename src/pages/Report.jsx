@@ -925,7 +925,7 @@ export default function Report() {
         <div>
 
           <h1>
-            Báo cáo Dược lâm sàng ngoại trú
+            BÁO CÁO DƯỢC LÂM SÀNG NGOẠI TRÚ
           </h1>
 
 

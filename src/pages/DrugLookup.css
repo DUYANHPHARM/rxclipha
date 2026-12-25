@@ -1,0 +1,942 @@
+/* =====================================================
+   DRUG LOOKUP
+===================================================== */
+
+.drug-lookup-page {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  color: #123b63;
+}
+
+/* =====================================================
+   PAGE HEADER
+===================================================== */
+
+.drug-lookup-page-header {
+  margin-bottom: 22px;
+}
+
+.drug-lookup-page-header h1 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin: 0;
+
+  color: #07549a;
+
+  font-size: 27px;
+  font-weight: 800;
+
+  line-height: 1.2;
+}
+
+.drug-lookup-page-header h1 svg {
+  color: #e15d4d;
+}
+
+.drug-lookup-page-header p {
+  margin: 7px 0 0;
+
+  color: #6b849c;
+
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* =====================================================
+   SEARCH CARD
+===================================================== */
+
+.drug-search-card {
+  position: relative;
+
+  width: 100%;
+
+  padding: 20px 21px;
+
+  background: #ffffff;
+
+  border: 1px solid #cbddec;
+  border-radius: 16px;
+
+  box-shadow:
+    0 7px 22px rgba(27, 78, 121, 0.06);
+
+  box-sizing: border-box;
+
+  margin-bottom: 16px;
+}
+
+.drug-search-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.drug-search-icon {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: #eaf3f8;
+
+  color: #0872b8;
+
+  flex: 0 0 auto;
+}
+
+.drug-search-title h2 {
+  margin: 0;
+
+  color: #064b7e;
+
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.drug-search-title p {
+  margin: 3px 0 0;
+
+  color: #6c8298;
+
+  font-size: 13px;
+}
+
+.drug-search-divider {
+  height: 1px;
+
+  background: #e3edf5;
+
+  margin: 13px 0 16px;
+}
+
+.drug-search-row {
+  display: grid;
+
+  grid-template-columns: minmax(0, 1fr) 125px;
+
+  gap: 10px;
+
+  width: 100%;
+}
+
+.drug-search-input-wrap {
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 0 14px;
+
+  border: 2px solid #c7dceb;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  box-sizing: border-box;
+}
+
+.drug-search-input-wrap svg {
+  color: #166aa4;
+
+  flex: 0 0 auto;
+}
+
+.drug-search-input-wrap input {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #173f61;
+
+  font-size: 14px;
+}
+
+.drug-search-input-wrap input::placeholder {
+  color: #8ba0b2;
+}
+
+.drug-search-button {
+  height: 44px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #0876b7,
+    #0867a7
+  );
+
+  color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  font-size: 14px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 6px 14px rgba(0, 105, 170, 0.18);
+
+  transition: 0.2s ease;
+}
+
+.drug-search-button:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 8px 18px rgba(0, 105, 170, 0.23);
+}
+
+/* =====================================================
+   SUGGESTIONS
+===================================================== */
+
+.drug-suggestions {
+  position: absolute;
+
+  left: 21px;
+  right: 21px;
+
+  top: calc(100% - 11px);
+
+  z-index: 20;
+
+  background: #ffffff;
+
+  border: 1px solid #d6e3ed;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 12px 30px rgba(15, 61, 96, 0.14);
+
+  overflow: hidden;
+}
+
+.drug-suggestions button {
+  width: 100%;
+
+  border: none;
+
+  background: #ffffff;
+
+  padding: 10px 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.drug-suggestions button:hover {
+  background: #f1f7fb;
+}
+
+.drug-suggestions button svg {
+  color: #0875b6;
+}
+
+.drug-suggestions span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.drug-suggestions strong {
+  color: #124b73;
+  font-size: 13px;
+}
+
+.drug-suggestions small {
+  color: #7a8fa2;
+  font-size: 11px;
+}
+
+/* =====================================================
+   EMPTY
+===================================================== */
+
+.drug-empty-state {
+  min-height: 270px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px solid #d8e5ef;
+  border-radius: 16px;
+
+  color: #7890a3;
+}
+
+.drug-empty-state svg {
+  color: #8db7d1;
+
+  margin-bottom: 11px;
+}
+
+.drug-empty-state h2 {
+  margin: 0;
+
+  color: #345d7c;
+
+  font-size: 18px;
+}
+
+.drug-empty-state p {
+  margin: 7px 0 0;
+
+  color: #8094a5;
+
+  font-size: 13px;
+}
+
+/* =====================================================
+   RESULT GRID
+===================================================== */
+
+.drug-result {
+  width: 100%;
+}
+
+.drug-result-grid {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 14px;
+
+  align-items: start;
+}
+
+.drug-result-grid.has-injection {
+  grid-template-columns:
+    minmax(0, 1.9fr)
+    minmax(330px, 1fr);
+}
+
+/* =====================================================
+   COMMON CARDS
+===================================================== */
+
+.drug-main-card,
+.drug-injection-card {
+  min-width: 0;
+
+  background: #ffffff;
+
+  border: 1px solid #d5e2ed;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 6px 18px rgba(29, 75, 112, 0.06);
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+}
+
+/* =====================================================
+   CARD HEADER
+===================================================== */
+
+.drug-card-header {
+  padding: 17px 18px 15px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f4f9fd,
+      #edf5fc
+    );
+
+  border-bottom: 1px solid #d8e7f3;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 15px;
+}
+
+.drug-section-label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #164d78;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 0.25px;
+}
+
+.drug-card-header h2 {
+  margin: 0;
+
+  color: #064b80;
+
+  font-size: 24px;
+  font-weight: 800;
+
+  line-height: 1.15;
+}
+
+.drug-card-header p {
+  margin: 5px 0 0;
+
+  color: #607d95;
+
+  font-size: 13px;
+}
+
+.drug-type-badge {
+  padding: 6px 10px;
+
+  border: 1px solid #cde2f5;
+
+  border-radius: 8px;
+
+  background: #edf7ff;
+
+  color: #1262a2;
+
+  font-size: 12px;
+
+  white-space: nowrap;
+}
+
+/* =====================================================
+   INFO BLOCKS
+===================================================== */
+
+.drug-info-block {
+  margin: 10px 14px;
+
+  padding: 13px 14px;
+
+  border: 1px solid #dce8f0;
+
+  border-radius: 11px;
+
+  background: #ffffff;
+
+  box-sizing: border-box;
+}
+
+.drug-info-heading {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  margin-bottom: 7px;
+
+  color: #0a527f;
+
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.drug-info-heading svg {
+  flex: 0 0 auto;
+}
+
+.drug-info-content {
+  color: #345873;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+.drug-info-content p {
+  margin: 0;
+}
+
+/* =====================================================
+   COLOR BLOCKS
+===================================================== */
+
+.drug-info-block.indication {
+  background: #eefbf5;
+  border-color: #bfeedd;
+}
+
+.drug-info-block.indication .drug-info-heading {
+  color: #148a62;
+}
+
+.drug-info-block.contraindication {
+  background: #fff2f2;
+  border-color: #ffcaca;
+}
+
+.drug-info-block.contraindication .drug-info-heading {
+  color: #c72f2f;
+}
+
+.drug-info-block.precaution {
+  background: #fff9e9;
+  border-color: #f6db8a;
+}
+
+.drug-info-block.precaution .drug-info-heading {
+  color: #b66b00;
+}
+
+.drug-info-block.note {
+  background: #f5f1ff;
+  border-color: #ddd0ff;
+}
+
+.drug-info-block.note .drug-info-heading {
+  color: #6751bd;
+}
+
+/* =====================================================
+   DOSAGE
+===================================================== */
+
+.dosage-block {
+  background: #eef6ff;
+
+  border-color: #c7dcfa;
+}
+
+.dosage-block > .drug-info-heading {
+  color: #1459a0;
+}
+
+.dosage-item {
+  display: grid;
+
+  grid-template-columns:
+    230px
+    minmax(0, 1fr);
+
+  gap: 12px;
+
+  padding: 10px 11px;
+
+  margin-top: 7px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce8f4;
+
+  border-radius: 9px;
+
+  box-sizing: border-box;
+}
+
+.dosage-title {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  font-size: 13px;
+}
+
+.dosage-title svg {
+  flex: 0 0 auto;
+}
+
+.dosage-item p {
+  margin: 0;
+
+  color: #365770;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+}
+
+.dosage-normal .dosage-title {
+  color: #15936c;
+}
+
+.dosage-renal .dosage-title {
+  color: #1e64a8;
+}
+
+.dosage-hepatic .dosage-title {
+  color: #d46b12;
+}
+
+/* =====================================================
+   INJECTION CARD
+===================================================== */
+
+.drug-injection-card {
+  background: #ffffff;
+}
+
+.injection-header {
+  align-items: center;
+}
+
+.injection-title {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  color: #125da1;
+}
+
+.injection-title svg {
+  color: #2178bd;
+}
+
+.injection-title h2 {
+  margin: 0;
+
+  font-size: 17px;
+}
+
+/* =====================================================
+   INJECTION INFO
+===================================================== */
+
+.injection-info-block {
+  margin: 10px 14px;
+
+  padding: 13px 14px;
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f7fafc,
+      #f2f7fb
+    );
+
+  border: 1px solid #e2ebf2;
+}
+
+.injection-info-heading {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  margin-bottom: 6px;
+
+  color: #174f83;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.injection-info-heading svg {
+  color: #0878c1;
+
+  flex: 0 0 auto;
+}
+
+.injection-info-content {
+  color: #425f76;
+
+  font-size: 13px;
+
+  line-height: 1.55;
+}
+
+.injection-info-content p {
+  margin: 0 0 5px;
+}
+
+.injection-info-content p:last-child {
+  margin-bottom: 0;
+}
+
+.injection-info-block.special {
+  background: #fff9e9;
+  border-color: #f4dda0;
+}
+
+.injection-info-block.special
+  .injection-info-heading {
+  color: #a86a00;
+}
+
+.injection-info-block.special
+  .injection-info-heading svg {
+  color: #efb321;
+}
+
+/* =====================================================
+   REFERENCES
+   CHUNG CHO CẢ 2 BLOCK
+===================================================== */
+
+.drug-reference-card {
+  width: 100%;
+
+  margin-top: 14px;
+
+  padding: 14px 17px;
+
+  background: #edf7ff;
+
+  border: 1px solid #c8e0f4;
+
+  border-radius: 13px;
+
+  box-sizing: border-box;
+}
+
+.drug-reference-title {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  color: #0d5b92;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  margin-bottom: 10px;
+}
+
+.drug-reference-title svg {
+  color: #156aa5;
+}
+
+.drug-reference-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.drug-reference-item {
+  display: grid;
+
+  grid-template-columns: 32px minmax(0, 1fr);
+
+  gap: 5px;
+
+  color: #46677f;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+.drug-reference-item strong {
+  color: #075b96;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media screen and (max-width: 1100px) {
+
+  .drug-result-grid.has-injection {
+    grid-template-columns: 1fr;
+  }
+
+  .drug-injection-card {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 700px) {
+
+  .drug-lookup-page-header {
+    margin-top: 16px;
+    margin-bottom: 17px;
+  }
+
+  .drug-lookup-page-header h1 {
+    font-size: 22px;
+  }
+
+  .drug-lookup-page-header h1 svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .drug-lookup-page-header p {
+    font-size: 12px;
+  }
+
+  .drug-search-card {
+    padding: 15px;
+
+    border-radius: 14px;
+  }
+
+  .drug-search-title {
+    gap: 10px;
+  }
+
+  .drug-search-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .drug-search-title h2 {
+    font-size: 14px;
+  }
+
+  .drug-search-title p {
+    font-size: 11px;
+  }
+
+  .drug-search-row {
+    grid-template-columns: 1fr;
+
+    gap: 8px;
+  }
+
+  .drug-search-input-wrap,
+  .drug-search-button {
+    height: 42px;
+  }
+
+  .drug-search-button {
+    width: 100%;
+  }
+
+  .drug-card-header {
+    padding: 14px;
+
+    gap: 8px;
+  }
+
+  .drug-card-header h2 {
+    font-size: 20px;
+  }
+
+  .drug-card-header p {
+    font-size: 12px;
+  }
+
+  .drug-type-badge {
+    font-size: 10px;
+    padding: 5px 7px;
+  }
+
+  .drug-info-block,
+  .injection-info-block {
+    margin: 8px 10px;
+
+    padding: 11px;
+  }
+
+  .drug-info-heading,
+  .injection-info-heading {
+    font-size: 13px;
+  }
+
+  .drug-info-content,
+  .injection-info-content {
+    font-size: 12px;
+  }
+
+  .dosage-item {
+    grid-template-columns: 1fr;
+
+    gap: 5px;
+
+    padding: 9px;
+  }
+
+  .dosage-title {
+    font-size: 12px;
+  }
+
+  .dosage-item p {
+    font-size: 12px;
+  }
+
+  .injection-title h2 {
+    font-size: 15px;
+  }
+
+  .drug-reference-card {
+    padding: 12px 13px;
+  }
+
+  .drug-reference-title {
+    font-size: 13px;
+  }
+
+  .drug-reference-item {
+    font-size: 11px;
+
+    grid-template-columns: 28px minmax(0, 1fr);
+  }
+}
+
+@media screen and (max-width: 390px) {
+
+  .drug-lookup-page-header h1 {
+    font-size: 20px;
+  }
+
+  .drug-lookup-page-header p {
+    font-size: 11px;
+  }
+
+  .drug-card-header h2 {
+    font-size: 18px;
+  }
+
+  .drug-info-heading,
+  .injection-info-heading {
+    font-size: 12px;
+  }
+
+  .drug-info-content,
+  .injection-info-content,
+  .dosage-item p {
+    font-size: 11px;
+  }
+
+  .drug-reference-title {
+    font-size: 12px;
+  }
+
+  .drug-reference-item {
+    font-size: 10px;
+  }
+}

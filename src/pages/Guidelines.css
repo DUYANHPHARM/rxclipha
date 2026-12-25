@@ -1,0 +1,1177 @@
+/* =========================================================
+   RXCLIPHA - HƯỚNG DẪN ĐIỀU TRỊ
+========================================================= */
+
+.guidelines-page {
+  width: 100%;
+  box-sizing: border-box;
+  color: #214e7b;
+}
+
+.guidelines-page-header {
+  margin: 26px 0 18px;
+}
+
+.guidelines-page-header h1 {
+  margin: 0;
+  color: #07579d;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.guidelines-page-header p {
+  margin: 7px 0 0;
+  color: #66809f;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.guidelines-search-card {
+  position: relative;
+  width: 100%;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 17px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  border: 1.5px solid #a8d2f7;
+  border-radius: 15px;
+  background: #fff;
+  color: #0876c9;
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.05);
+}
+
+.guidelines-search-card input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #214e7b;
+  font-size: 14px;
+}
+
+.guidelines-search-card input::placeholder {
+  color: #91aac2;
+}
+
+.guidelines-clear-search {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 50%;
+  background: #eef6fc;
+  color: #7795b0;
+  cursor: pointer;
+}
+
+/* =========================================================
+   CATEGORY
+========================================================= */
+
+.guidelines-category-section {
+  margin-bottom: 22px;
+}
+
+.guidelines-section-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.guidelines-section-title-row h2 {
+  margin: 0;
+  color: #214e7b;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.guidelines-category-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.guidelines-category {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 7px 10px;
+  border: 1px solid #d9e8f5;
+  border-radius: 10px;
+  background: #fff;
+  color: #315b83;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.18s ease;
+}
+
+.guidelines-category:hover {
+  border-color: #8fc4f2;
+  background: #f4faff;
+}
+
+.guidelines-category.active {
+  border-color: #087fd2;
+  background: linear-gradient(135deg, #168fe0, #0874c4);
+  color: #fff;
+  box-shadow: 0 7px 16px rgba(8, 127, 210, 0.16);
+}
+
+.guidelines-filter-mobile-btn {
+  display: none;
+}
+
+/* =========================================================
+   LAYOUT
+========================================================= */
+
+.guidelines-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+/* =========================================================
+   FILTER
+========================================================= */
+
+.guidelines-filter-panel {
+  position: sticky;
+  top: 18px;
+  padding: 16px;
+  border: 1px solid #dceaf5;
+  border-radius: 16px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.guidelines-filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.guidelines-filter-header h2 {
+  margin: 0;
+  font-size: 17px;
+  color: #214e7b;
+}
+
+.guidelines-filter-header button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1782ca;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.guidelines-filter-group {
+  padding: 14px 0;
+  border-top: 1px solid #edf3f8;
+}
+
+.guidelines-filter-group:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.guidelines-filter-group h3 {
+  margin: 0 0 9px;
+  color: #315b83;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.guidelines-filter-group label {
+  min-height: 27px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #657f99;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.guidelines-filter-group input {
+  width: 14px;
+  height: 14px;
+  accent-color: #087fd2;
+}
+
+.guidelines-select {
+  position: relative;
+}
+
+.guidelines-select select {
+  width: 100%;
+  height: 35px;
+  padding: 0 28px 0 10px;
+  border: 1px solid #d8e6f2;
+  border-radius: 8px;
+  outline: 0;
+  appearance: none;
+  background: #fff;
+  color: #315b83;
+  font-size: 11px;
+}
+
+.guidelines-select svg {
+  position: absolute;
+  top: 50%;
+  right: 9px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #7893ab;
+}
+
+/* =========================================================
+   RESULTS
+========================================================= */
+
+.guidelines-results {
+  min-width: 0;
+}
+
+.guidelines-results-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 11px;
+}
+
+.guidelines-results-header h2 {
+  margin: 0;
+  color: #214e7b;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.guidelines-results-header p {
+  margin: 3px 0 0;
+  color: #7b93aa;
+  font-size: 10.5px;
+}
+
+.guidelines-sort {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #7890a6;
+  font-size: 10.5px;
+}
+
+.guidelines-sort select {
+  height: 34px;
+  padding: 0 9px;
+  border: 1px solid #d8e6f2;
+  border-radius: 8px;
+  background: #fff;
+  color: #315b83;
+  outline: 0;
+  font-size: 11px;
+}
+
+/* =========================================================
+   GUIDELINE CARD
+========================================================= */
+
+.guidelines-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.guideline-card {
+  position: relative;
+  min-width: 0;
+  min-height: 104px;
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto 18px;
+  align-items: center;
+  gap: 13px;
+  padding: 13px;
+  border: 1px solid #dceaf5;
+  border-radius: 15px;
+  background: #fff;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: 0.18s ease;
+}
+
+.guideline-card:hover {
+  border-color: #9bcaf0;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(32, 93, 143, 0.08);
+}
+
+.guideline-card-icon {
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  color: #1685d2;
+  background: #edf7ff;
+}
+
+.guideline-card-icon.tim-mạch {
+  color: #ef6382;
+  background: #fff0f4;
+}
+
+.guideline-card-icon.noi-tiet {
+  color: #e89b34;
+  background: #fff6e7;
+}
+
+.guideline-card-icon.ho-hap {
+  color: #ee6b84;
+  background: #fff0f3;
+}
+
+.guideline-card-icon.nhiem-khuan {
+  color: #e56a55;
+  background: #fff0ed;
+}
+
+.guideline-card-icon.than---tiet-nieu {
+  color: #3f8bd6;
+  background: #edf6ff;
+}
+
+.guideline-card-main {
+  min-width: 0;
+}
+
+.guideline-card-top {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+
+.guideline-card-top span {
+  padding: 3px 7px;
+  border-radius: 6px;
+  background: #edf6ff;
+  color: #2580c6;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.guideline-card-top em {
+  padding: 3px 7px;
+  border-radius: 6px;
+  background: #e7f4ff;
+  color: #1685d2;
+  font-size: 8.5px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.guideline-card-main h3 {
+  margin: 0;
+  color: #214e7b;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.guideline-card-main p {
+  margin: 4px 0 5px;
+  color: #6d87a0;
+  font-size: 10.5px;
+  line-height: 1.35;
+}
+
+.guideline-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #7c94aa;
+  font-size: 9.5px;
+}
+
+.guideline-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.guideline-summary-btn,
+.guideline-pdf-btn {
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  box-sizing: border-box;
+  white-space: nowrap;
+  font-size: 9.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.guideline-summary-btn {
+  border: 1px solid #0b8ce1;
+  background: #0788dd;
+  color: #fff;
+}
+
+.guideline-pdf-btn {
+  border: 1px solid #cfe1ef;
+  background: #fff;
+  color: #315b83;
+}
+
+.guideline-pdf-btn.disabled {
+  color: #9aabba;
+  background: #f8fbfd;
+  cursor: default;
+}
+
+.guideline-card-arrow {
+  color: #8aa4ba;
+}
+
+/* =========================================================
+   EMPTY
+========================================================= */
+
+.guidelines-empty {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dceaf5;
+  border-radius: 16px;
+  background: #fff;
+  text-align: center;
+  color: #8ba1b5;
+}
+
+.guidelines-empty h3 {
+  margin: 12px 0 4px;
+  color: #315b83;
+  font-size: 16px;
+}
+
+.guidelines-empty p {
+  margin: 0;
+  font-size: 11px;
+}
+
+.guidelines-empty button {
+  margin-top: 13px;
+  height: 34px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #0b83d4;
+  color: #fff;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+/* =========================================================
+   DETAIL
+========================================================= */
+
+.guideline-detail {
+  width: 100%;
+}
+
+.guideline-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 24px 0 13px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #2e6e9f;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.guideline-detail-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.guideline-detail-kicker {
+  display: inline-flex;
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: #edf7ff;
+  color: #2381c8;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.guideline-detail-head h1 {
+  margin: 7px 0 3px;
+  color: #07579d;
+  font-size: 27px;
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.guideline-detail-head p {
+  margin: 0;
+  color: #66809f;
+  font-size: 13px;
+}
+
+.guideline-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+.guideline-meta span {
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: #eef7fd;
+  color: #467192;
+  font-size: 9.5px;
+  font-weight: 650;
+}
+
+.guideline-detail-actions {
+  display: flex;
+  gap: 7px;
+  flex-shrink: 0;
+}
+
+.guideline-outline-btn,
+.guideline-primary-btn {
+  height: 37px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 12px;
+  border-radius: 9px;
+  text-decoration: none;
+  border: 1px solid #cfe1ef;
+  background: #fff;
+  color: #315b83;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.guideline-primary-btn {
+  border-color: #087fd2;
+  background: linear-gradient(135deg, #138ddd, #0878c8);
+  color: #fff;
+}
+
+.guideline-outline-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* =========================================================
+   TABS
+========================================================= */
+
+.guideline-tabs {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  overflow-x: auto;
+  border-bottom: 1px solid #dceaf5;
+  margin-bottom: 14px;
+}
+
+.guideline-tabs button {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 11px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #68839d;
+  font-size: 10px;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.guideline-tabs button.active {
+  border-bottom-color: #0a82d5;
+  color: #0878c8;
+}
+
+/* =========================================================
+   INFOGRAPHIC
+========================================================= */
+
+.guideline-infographic-card,
+.guideline-content-card {
+  padding: 17px;
+  border: 1px solid #dceaf5;
+  border-radius: 16px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.guideline-infographic-card {
+  background: linear-gradient(180deg, #f4faff 0%, #fff 100%);
+}
+
+.guideline-section-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.guideline-section-icon {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #e7f4ff;
+  color: #0b83d4;
+}
+
+.guideline-section-heading h2 {
+  margin: 0;
+  color: #214e7b;
+  font-size: 17px;
+  line-height: 1.2;
+}
+
+.guideline-section-heading p {
+  margin: 4px 0 0;
+  color: #7690a7;
+  font-size: 10.5px;
+  line-height: 1.4;
+}
+
+.infographic-chips {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  margin: 14px 0 12px;
+  padding-bottom: 2px;
+}
+
+.infographic-chips span {
+  flex-shrink: 0;
+  padding: 7px 10px;
+  border: 1px solid #d7e7f3;
+  border-radius: 8px;
+  background: #fff;
+  color: #4b6f8f;
+  font-size: 9.5px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.infographic-chips span.active {
+  border-color: #0788dd;
+  background: #0788dd;
+  color: #fff;
+}
+
+.infographic-viewer {
+  width: 100%;
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid #d9e9f5;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.infographic-viewer img {
+  display: block;
+  width: 100%;
+  max-height: 900px;
+  object-fit: contain;
+}
+
+.infographic-placeholder {
+  width: 100%;
+  min-height: 450px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #91a9bd;
+  text-align: center;
+}
+
+.infographic-placeholder strong {
+  color: #52728e;
+  font-size: 15px;
+}
+
+.infographic-placeholder span {
+  max-width: 330px;
+  color: #91a5b7;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.infographic-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 11px;
+}
+
+.infographic-footer span {
+  margin-left: auto;
+  color: #8198ac;
+  font-size: 9.5px;
+}
+
+/* =========================================================
+   CONTENT TABS
+========================================================= */
+
+.guideline-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.guideline-info-grid > div {
+  padding: 13px;
+  border: 1px solid #e0edf6;
+  border-radius: 11px;
+  background: #f9fcfe;
+}
+
+.guideline-info-grid small {
+  display: block;
+  margin-bottom: 5px;
+  color: #8aa0b4;
+  font-size: 9px;
+}
+
+.guideline-info-grid strong {
+  display: block;
+  color: #315b83;
+  font-size: 11px;
+}
+
+.guideline-content-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.guideline-content-list div {
+  min-height: 45px;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid #e0edf6;
+  border-radius: 10px;
+  background: #fbfdff;
+}
+
+.guideline-content-list span {
+  color: #1685d2;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.guideline-content-list strong {
+  color: #315b83;
+  font-size: 11px;
+}
+
+.guideline-content-list svg {
+  color: #8ba2b7;
+}
+
+.guideline-keypoints {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.guideline-keypoints div {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+}
+
+.guideline-keypoints span {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e7f4ff;
+  color: #0878c8;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.guideline-keypoints p {
+  margin: 4px 0 0;
+  color: #587791;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.related-guideline-empty {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: #8aa1b5;
+  text-align: center;
+}
+
+.related-guideline-empty strong {
+  color: #52728e;
+  font-size: 14px;
+}
+
+.related-guideline-empty span {
+  max-width: 350px;
+  font-size: 10px;
+}
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.guideline-image-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  background: rgba(7, 30, 52, 0.82);
+  box-sizing: border-box;
+}
+
+.guideline-image-modal img {
+  max-width: 95vw;
+  max-height: 92vh;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+}
+
+.guideline-image-close {
+  position: fixed;
+  top: 18px;
+  right: 20px;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media screen and (max-width: 1100px) {
+  .guidelines-category-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .guidelines-layout {
+    grid-template-columns: 190px minmax(0, 1fr);
+  }
+
+  .guideline-card {
+    grid-template-columns: 68px minmax(0, 1fr);
+  }
+
+  .guideline-card-actions {
+    grid-column: 2;
+  }
+
+  .guideline-card-arrow {
+    display: none;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media screen and (max-width: 700px) {
+  .guidelines-page-header {
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+
+  .guidelines-page-header h1 {
+    font-size: 23px;
+  }
+
+  .guidelines-page-header p {
+    font-size: 12.5px;
+  }
+
+  .guidelines-search-card {
+    min-height: 48px;
+    padding: 0 13px;
+    border-radius: 12px;
+  }
+
+  .guidelines-search-card input {
+    font-size: 12px;
+  }
+
+  .guidelines-category-list {
+    display: flex;
+    overflow-x: auto;
+    gap: 7px;
+    padding-bottom: 4px;
+  }
+
+  .guidelines-category {
+    flex: 0 0 auto;
+    min-height: 38px;
+    padding: 6px 10px;
+    font-size: 10.5px;
+  }
+
+  .guidelines-filter-mobile-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 10px;
+    border: 1px solid #d7e7f3;
+    border-radius: 8px;
+    background: #fff;
+    color: #34709a;
+    font-size: 10px;
+  }
+
+  .guidelines-layout {
+    display: block;
+  }
+
+  .guidelines-filter-panel {
+    display: none;
+    position: static;
+    margin-bottom: 12px;
+  }
+
+  .guidelines-layout.filters-open .guidelines-filter-panel {
+    display: block;
+  }
+
+  .guidelines-results-header {
+    align-items: flex-start;
+  }
+
+  .guidelines-results-header h2 {
+    font-size: 16px;
+  }
+
+  .guidelines-results-header p {
+    font-size: 9.5px;
+  }
+
+  .guidelines-sort {
+    display: none;
+  }
+
+  .guideline-card {
+    min-height: 0;
+    grid-template-columns: 55px minmax(0, 1fr);
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .guideline-card-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 11px;
+  }
+
+  .guideline-card-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .guideline-card-main h3 {
+    font-size: 13px;
+  }
+
+  .guideline-card-main p {
+    font-size: 9.5px;
+  }
+
+  .guideline-card-meta {
+    font-size: 8.5px;
+  }
+
+  .guideline-card-actions {
+    grid-column: 2;
+    gap: 5px;
+  }
+
+  .guideline-summary-btn,
+  .guideline-pdf-btn {
+    height: 29px;
+    padding: 0 8px;
+    font-size: 8.5px;
+  }
+
+  .guideline-card-arrow {
+    display: none;
+  }
+
+  .guideline-detail-head {
+    display: block;
+  }
+
+  .guideline-detail-head h1 {
+    font-size: 23px;
+  }
+
+  .guideline-detail-head p {
+    font-size: 11.5px;
+  }
+
+  .guideline-detail-actions {
+    margin-top: 12px;
+  }
+
+  .guideline-tabs {
+    margin-right: -2px;
+  }
+
+  .guideline-tabs button {
+    min-height: 38px;
+    padding: 0 8px;
+    font-size: 9px;
+  }
+
+  .guideline-infographic-card,
+  .guideline-content-card {
+    padding: 12px;
+    border-radius: 13px;
+  }
+
+  .guideline-section-heading h2 {
+    font-size: 15px;
+  }
+
+  .guideline-section-heading p {
+    font-size: 9.5px;
+  }
+
+  .infographic-viewer {
+    min-height: 260px;
+  }
+
+  .infographic-placeholder {
+    min-height: 260px;
+  }
+
+  .infographic-footer {
+    flex-wrap: wrap;
+  }
+
+  .infographic-footer span {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .guideline-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .guideline-image-modal {
+    padding: 15px;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .guidelines-page-header h1 {
+    font-size: 21px;
+  }
+
+  .guidelines-page-header p {
+    font-size: 11.5px;
+  }
+
+  .guideline-card-main h3 {
+    font-size: 12px;
+  }
+
+  .guideline-card-main p {
+    font-size: 9px;
+  }
+
+  .guideline-summary-btn,
+  .guideline-pdf-btn {
+    font-size: 8px;
+    padding: 0 7px;
+  }
+
+  .guideline-detail-head h1 {
+    font-size: 21px;
+  }
+}

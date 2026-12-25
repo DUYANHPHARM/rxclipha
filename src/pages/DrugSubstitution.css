@@ -1,0 +1,1463 @@
+/* =========================================================
+   DRUG SUBSTITUTION
+========================================================= */
+
+.drug-substitution-page {
+  width: 100%;
+  box-sizing: border-box;
+  color: #123b73;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.substitution-page-header {
+  width: 100%;
+  margin: 0 0 26px;
+}
+
+.substitution-title-block {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.substitution-title-icon {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+
+  border-radius: 17px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0878d1;
+
+  background: #eaf5ff;
+}
+
+.substitution-title-block h1 {
+  margin: 0;
+
+  color: #07579d;
+
+  font-size: 25px;
+  font-weight: 800;
+
+  letter-spacing: -0.5px;
+
+  line-height: 1.1;
+}
+
+.substitution-title-block p {
+  margin: 7px 0 0;
+
+  color: #66809f;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   SEARCH CARD
+========================================================= */
+
+.substitution-search-card {
+  position: relative;
+
+  width: 100%;
+
+  padding: 22px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d7e7f6;
+
+  border-radius: 18px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 25px rgba(35, 96, 145, 0.07);
+}
+
+.substitution-search-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  margin-bottom: 20px;
+
+  color: #0878d1;
+}
+
+.substitution-search-heading h2 {
+  margin: 0;
+
+  font-size: 22px;
+
+  color: #0b4f91;
+
+  font-weight: 800;
+}
+
+.substitution-search-grid {
+  display: grid;
+
+  /* Thuốc cần thay thế hẹp hơn,
+     Lý do thay thế rộng hơn */
+  grid-template-columns:
+    0.85fr
+    1.15fr
+    1fr;
+
+  gap: 26px;
+
+  align-items: start;
+}
+
+.substitution-search-column {
+  position: relative;
+
+  min-width: 0;
+}
+
+.substitution-search-column > label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #123f75;
+
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.substitution-input-wrapper {
+  position: relative;
+
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 13px;
+
+  box-sizing: border-box;
+
+  border: 1.5px solid #9dcdf5;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #1477c9;
+}
+
+.substitution-input-wrapper:focus-within {
+  border-color: #0878d1;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 120, 209, 0.08);
+}
+
+.substitution-input-wrapper > svg {
+  flex: 0 0 auto;
+}
+
+.substitution-input-wrapper input {
+  width: 100%;
+
+  min-width: 0;
+
+  margin: 0 9px;
+
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  color: #153e6e;
+
+  font-size: 14px;
+
+  background: transparent;
+}
+
+.substitution-input-wrapper input::placeholder {
+  color: #91a7bd;
+}
+
+.substitution-clear-button {
+  width: 25px;
+  height: 25px;
+
+  padding: 0;
+
+  border: none;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+
+  color: #8ba1b5;
+
+  cursor: pointer;
+}
+
+.substitution-clear-button:hover {
+  background: #eef5fa;
+  color: #176cae;
+}
+
+/* =========================================================
+   SUGGESTIONS
+========================================================= */
+
+.substitution-suggestions,
+.indication-suggestions {
+  position: absolute;
+
+  left: 0;
+  right: 0;
+
+  top: 76px;
+
+  z-index: 50;
+
+  overflow: hidden;
+
+  border: 1px solid #d8e8f6;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 14px 30px rgba(25, 73, 112, 0.14);
+}
+
+.substitution-suggestions button {
+  width: 100%;
+
+  min-height: 54px;
+
+  padding: 9px 12px;
+
+  border: none;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  text-align: left;
+
+  background: #ffffff;
+
+  color: #1769ae;
+
+  cursor: pointer;
+}
+
+.substitution-suggestions button:hover {
+  background: #edf7ff;
+}
+
+.substitution-suggestions button > svg {
+  flex: 0 0 auto;
+}
+
+.substitution-suggestions button span {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.substitution-suggestions strong {
+  font-size: 14px;
+  color: #124b86;
+}
+
+.substitution-suggestions small {
+  color: #7790a9;
+  font-size: 11px;
+}
+
+/* =========================================================
+   REASONS
+========================================================= */
+
+.reason-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 8px;
+}
+
+.reason-button {
+  min-height: 36px;
+
+  width: 100%;
+
+  padding: 7px 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  border: 1px solid #dbe7f1;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #254d75;
+
+  font-size: 11px;
+  font-weight: 650;
+
+  /* Không cho tên lý do bị xuống dòng */
+  white-space: nowrap;
+
+  box-sizing: border-box;
+
+  cursor: pointer;
+
+  transition: 0.18s ease;
+}
+
+.reason-button:hover {
+  border-color: #9dcdf5;
+  background: #f4faff;
+}
+
+.reason-button.active {
+  border-color: #4a9be0;
+
+  background: #edf7ff;
+
+  color: #0871c4;
+
+  box-shadow:
+    0 0 0 1px rgba(8, 113, 196, 0.06);
+}
+
+.reason-button.reason-red.active {
+  border-color: #f2a8b1;
+
+  background: #fff3f4;
+
+  color: #d93448;
+}
+
+.reason-button.reason-yellow.active {
+  border-color: #efc86c;
+
+  background: #fff9e9;
+
+  color: #b77900;
+}
+
+/* =========================================================
+   INDICATION
+========================================================= */
+
+.indication-suggestions {
+  top: 76px;
+
+  max-height: 230px;
+
+  overflow-y: auto;
+}
+
+.indication-suggestions button {
+  width: 100%;
+
+  padding: 11px 13px;
+
+  border: none;
+
+  border-bottom: 1px solid #edf2f6;
+
+  text-align: left;
+
+  background: #ffffff;
+
+  color: #214c77;
+
+  font-size: 13px;
+
+  cursor: pointer;
+}
+
+.indication-suggestions button:hover {
+  background: #f1f8ff;
+}
+
+.popular-indications {
+  margin-top: 10px;
+
+  padding: 11px;
+
+  border-radius: 10px;
+
+  background: #f2f8fd;
+}
+
+.popular-indications strong {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #17548c;
+
+  font-size: 11.5px;
+}
+
+.popular-indications > div {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 6px;
+}
+
+.popular-indications button {
+  padding: 6px 9px;
+
+  border: 1px solid #d5e6f5;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #21609a;
+
+  font-size: 10.5px;
+
+  cursor: pointer;
+}
+
+.popular-indications button:hover {
+  border-color: #8dc3ef;
+
+  background: #eaf6ff;
+}
+
+/* =========================================================
+   MAIN SEARCH BUTTON
+========================================================= */
+
+.substitution-search-main-button {
+  width: 42%;
+
+  min-width: 300px;
+
+  height: 48px;
+
+  margin: 20px auto 0;
+
+  border: none;
+
+  border-radius: 11px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #0b8de0,
+      #0870c7
+    );
+
+  box-shadow:
+    0 8px 18px rgba(8, 112, 199, 0.2);
+
+  font-size: 15px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.substitution-search-main-button:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 11px 24px rgba(8, 112, 199, 0.25);
+}
+
+/* =========================================================
+   RESULT GRID
+========================================================= */
+
+.substitution-result-grid {
+  display: grid;
+
+  grid-template-columns:
+    315px
+    minmax(0, 1fr);
+
+  gap: 14px;
+
+  margin-top: 16px;
+}
+
+/* =========================================================
+   CURRENT DRUG
+========================================================= */
+
+.current-drug-card {
+  overflow: hidden;
+
+  border: 1px solid #f3c5ca;
+
+  border-radius: 16px;
+
+  background: #ffffff;
+}
+
+.current-drug-header {
+  min-height: 52px;
+
+  padding: 0 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #fff5f6;
+
+  border-bottom: 1px solid #f6d7da;
+}
+
+.current-drug-header h2 {
+  margin: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  color: #c52c42;
+
+  font-size: 15px;
+}
+
+.current-drug-header > span {
+  padding: 5px 8px;
+
+  border-radius: 6px;
+
+  background: #ffe4e7;
+
+  color: #d23349;
+
+  font-size: 10.5px;
+
+  font-weight: 750;
+}
+
+.current-drug-body {
+  padding: 17px;
+}
+
+.current-drug-main {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 16px;
+}
+
+.current-drug-icon {
+  width: 56px;
+  height: 56px;
+
+  flex: 0 0 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 15px;
+
+  background: #fff0f2;
+
+  color: #d9334a;
+}
+
+.current-drug-main h3 {
+  margin: 0;
+
+  color: #124b86;
+
+  font-size: 18px;
+}
+
+.current-drug-main p {
+  margin: 4px 0 0;
+
+  color: #6e88a2;
+
+  font-size: 11.5px;
+}
+
+.current-drug-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.current-drug-info > div {
+  display: grid;
+
+  grid-template-columns: 110px minmax(0, 1fr);
+
+  padding: 8px 0;
+
+  border-top: 1px solid #edf2f6;
+
+  gap: 7px;
+}
+
+.current-drug-info strong {
+  color: #204c78;
+
+  font-size: 10.5px;
+}
+
+.current-drug-info span {
+  color: #54718f;
+
+  font-size: 10.5px;
+
+  line-height: 1.4;
+}
+
+.reason-tag {
+  width: fit-content;
+
+  padding: 3px 7px;
+
+  border-radius: 5px;
+
+  color: #0870c7 !important;
+
+  background: #eaf5ff;
+
+  border: 1px solid #bcdcf4;
+}
+
+/* =========================================================
+   SUGGESTION RESULT
+========================================================= */
+
+.suggestions-result-card {
+  min-width: 0;
+
+  padding: 16px;
+
+  border: 1px solid #d8e7f3;
+
+  border-radius: 16px;
+
+  background: #ffffff;
+}
+
+.suggestions-result-header {
+  margin-bottom: 13px;
+}
+
+.suggestions-result-header h2 {
+  margin: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  color: #125497;
+
+  font-size: 18px;
+}
+
+.suggestions-result-header h2 span {
+  color: #7890a8;
+
+  font-size: 12px;
+
+  font-weight: 500;
+}
+
+.suggestion-cards {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.substitution-option-card {
+  position: relative;
+
+  min-width: 0;
+
+  padding: 14px 12px 11px;
+
+  border: 1px solid #dbe7f1;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  overflow: hidden;
+}
+
+.substitution-option-card.option-green {
+  border-color: #9fe0c1;
+
+  background:
+    linear-gradient(
+      180deg,
+      #f8fffb,
+      #ffffff
+    );
+}
+
+.substitution-option-card.option-yellow {
+  background:
+    linear-gradient(
+      180deg,
+      #fffdf6,
+      #ffffff
+    );
+}
+
+.option-number {
+  position: absolute;
+
+  top: 9px;
+  left: 9px;
+
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #7d95ad;
+
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.option-green .option-number {
+  background: #16b879;
+}
+
+.option-icon {
+  width: 43px;
+  height: 43px;
+
+  margin-bottom: 9px;
+
+  margin-left: 29px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #edf7ff;
+
+  color: #0876ca;
+}
+
+.option-green .option-icon {
+  color: #0da86c;
+  background: #e8faf1;
+}
+
+.option-content h3 {
+  margin: 0;
+
+  color: #0d4f91;
+
+  font-size: 14px;
+
+  line-height: 1.25;
+}
+
+.option-content > p {
+  margin: 3px 0 10px;
+
+  color: #7188a0;
+
+  font-size: 10.5px;
+
+  line-height: 1.35;
+}
+
+.option-reasons {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+
+  min-height: 86px;
+}
+
+.option-reasons > div {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 5px;
+
+  color: #4f6d89;
+
+  font-size: 10.5px;
+
+  line-height: 1.35;
+}
+
+.option-reasons > div svg {
+  flex: 0 0 auto;
+
+  margin-top: 1px;
+
+  color: #10b879;
+}
+
+.option-reasons .option-warning {
+  color: #7c6b4d;
+}
+
+.option-reasons .option-warning svg {
+  color: #e6a100;
+}
+
+.view-option-button {
+  width: 100%;
+
+  height: 32px;
+
+  margin-top: 11px;
+
+  border: 1px solid #acd4f4;
+
+  border-radius: 7px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 4px;
+
+  background: #f2f9ff;
+
+  color: #075aa5;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.view-option-button:hover {
+  background: #e5f4ff;
+}
+
+/* =========================================================
+   OPTION DETAIL
+========================================================= */
+
+.option-detail {
+  margin-top: 10px;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  background: #f3f8fc;
+
+  border: 1px solid #dce9f3;
+}
+
+.option-detail > div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+
+  padding: 5px 0;
+
+  border-bottom: 1px solid #e5edf4;
+}
+
+.option-detail > div:last-child {
+  border-bottom: none;
+}
+
+.option-detail strong {
+  color: #315a80;
+
+  font-size: 9.5px;
+}
+
+.option-detail span {
+  color: #5e7790;
+
+  font-size: 10px;
+
+  line-height: 1.35;
+}
+
+/* =========================================================
+   BOTTOM GRID
+========================================================= */
+
+.substitution-bottom-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 2fr)
+    minmax(320px, 1.1fr);
+
+  gap: 14px;
+
+  margin-top: 14px;
+}
+
+/* =========================================================
+   COMPARISON
+========================================================= */
+
+.comparison-card {
+  min-width: 0;
+
+  border: 1px solid #d8e6f2;
+
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  overflow: hidden;
+}
+
+.comparison-header {
+  padding: 15px 17px;
+
+  border-bottom: 1px solid #e1ebf3;
+}
+
+.comparison-header h2 {
+  margin: 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  color: #125497;
+
+  font-size: 17px;
+}
+
+.comparison-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+.comparison-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  table-layout: fixed;
+
+  font-size: 10.5px;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 8px 7px;
+
+  border-right: 1px solid #dce7ef;
+  border-bottom: 1px solid #dce7ef;
+
+  vertical-align: middle;
+
+  text-align: center;
+
+  color: #496a87;
+
+  line-height: 1.35;
+}
+
+.comparison-table thead th {
+  background: #f3f8fc;
+
+  color: #0c4d8d;
+
+  font-weight: 750;
+}
+
+.comparison-table thead th:first-child {
+  width: 125px;
+
+  text-align: left;
+}
+
+.comparison-table tbody th {
+  background: #f8fbfd;
+
+  color: #234f78;
+
+  text-align: left;
+
+  font-weight: 700;
+}
+
+.comparison-table small {
+  display: block;
+
+  margin-top: 2px;
+
+  color: #8298ad;
+
+  font-size: 8.5px;
+
+  font-weight: 500;
+}
+
+/* =========================================================
+   INFO COLUMN
+========================================================= */
+
+.substitution-info-column {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+/* =========================================================
+   BASIS
+========================================================= */
+
+.basis-card {
+  padding: 16px;
+
+  border: 1px solid #bfe8d1;
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #f5fff9,
+      #ffffff
+    );
+}
+
+.basis-header {
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 13px;
+}
+
+.basis-icon {
+  width: 37px;
+  height: 37px;
+
+  flex: 0 0 37px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  color: #0ba76c;
+
+  background: #dcf7e9;
+}
+
+.basis-header h2 {
+  margin: 0;
+
+  color: #11835a;
+
+  font-size: 16px;
+}
+
+.basis-header p {
+  margin: 3px 0 0;
+
+  color: #6d8b7d;
+
+  font-size: 10.5px;
+}
+
+.basis-list {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 8px 12px;
+}
+
+.basis-list > div {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 6px;
+
+  color: #58766a;
+
+  font-size: 10.5px;
+
+  line-height: 1.3;
+}
+
+.basis-list svg {
+  flex: 0 0 auto;
+
+  color: #12ad72;
+}
+
+/* =========================================================
+   CLINICAL WARNING
+========================================================= */
+
+.clinical-warning-card {
+  padding: 15px;
+
+  border: 1px solid #f0d294;
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #fffaf0,
+      #ffffff
+    );
+}
+
+.clinical-warning-header {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  margin-bottom: 9px;
+
+  color: #e39a00;
+}
+
+.clinical-warning-header h2 {
+  margin: 0;
+
+  color: #bd7600;
+
+  font-size: 15px;
+}
+
+.clinical-warning-card ul {
+  margin: 0;
+
+  padding-left: 17px;
+}
+
+.clinical-warning-card li {
+  margin-bottom: 6px;
+
+  color: #6f634c;
+
+  font-size: 10.5px;
+
+  line-height: 1.4;
+}
+
+.clinical-warning-card li:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   EMPTY
+========================================================= */
+
+.substitution-empty {
+  min-height: 280px;
+
+  margin-top: 18px;
+
+  border: 1px solid #dce8f2;
+
+  border-radius: 17px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: #83a1ba;
+
+  background: #ffffff;
+}
+
+.substitution-empty h2 {
+  margin: 14px 0 5px;
+
+  color: #315e88;
+
+  font-size: 20px;
+}
+
+.substitution-empty p {
+  margin: 0;
+
+  color: #7a91a7;
+
+  font-size: 13px;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media screen and (max-width: 1200px) {
+
+  .substitution-search-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .substitution-search-column:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .suggestion-cards {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .substitution-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media screen and (max-width: 900px) {
+
+  .substitution-page-header {
+    margin-bottom: 20px;
+  }
+
+  .substitution-title-block {
+    align-items: flex-start;
+  }
+
+  .substitution-title-icon {
+    width: 48px;
+    height: 48px;
+
+    flex: 0 0 48px;
+  }
+
+  .substitution-title-block h1 {
+    font-size: 25px;
+  }
+
+  .substitution-title-block p {
+    font-size: 12px;
+  }
+
+  .substitution-search-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .substitution-search-column:last-child {
+    grid-column: auto;
+  }
+
+  .substitution-result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .suggestion-cards {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media screen and (max-width: 600px) {
+
+  .substitution-page-header {
+    margin-top: 16px;
+  }
+
+  .substitution-title-block {
+    gap: 11px;
+  }
+
+  .substitution-title-icon {
+    width: 43px;
+    height: 43px;
+
+    flex: 0 0 43px;
+
+    border-radius: 12px;
+  }
+
+  .substitution-title-icon svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .substitution-title-block h1 {
+    font-size: 21px;
+  }
+
+  .substitution-title-block p {
+    margin-top: 5px;
+
+    font-size: 11px;
+
+    line-height: 1.4;
+  }
+
+  .substitution-search-card {
+    padding: 15px;
+
+    border-radius: 15px;
+  }
+
+  .substitution-search-heading {
+    margin-bottom: 15px;
+  }
+
+  .substitution-search-heading h2 {
+    font-size: 18px;
+  }
+
+  .reason-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 8px;
+  }
+
+  .reason-button {
+    min-width: 0;
+    padding-left: 6px;
+    padding-right: 6px;
+    font-size: 10.5px;
+    white-space: nowrap;
+  }
+
+  .substitution-search-main-button {
+    width: 100%;
+    min-width: 0;
+
+    height: 44px;
+
+    font-size: 13px;
+  }
+
+  .suggestions-result-card {
+    padding: 12px;
+  }
+
+  .suggestions-result-header h2 {
+    font-size: 15px;
+  }
+
+  .suggestion-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .current-drug-card {
+    border-radius: 14px;
+  }
+
+  .comparison-card {
+    border-radius: 14px;
+  }
+
+  .comparison-table {
+    min-width: 720px;
+  }
+
+  .basis-list {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media screen and (max-width: 390px) {
+
+  .substitution-title-block h1 {
+    font-size: 19px;
+  }
+
+  .substitution-title-block p {
+    font-size: 10px;
+  }
+
+  .substitution-search-heading h2 {
+    font-size: 17px;
+  }
+
+  .reason-button {
+    font-size: 9.8px;
+    padding-left: 5px;
+    padding-right: 5px;
+    gap: 4px;
+    white-space: nowrap;
+  }
+
+  .current-drug-main h3 {
+    font-size: 16px;
+  }
+
+}

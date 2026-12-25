@@ -1680,3 +1680,46 @@
   }
 
 }
+
+
+/* =====================================================
+   ĐỒNG BỘ TIÊU ĐỀ VỚI TRA CỨU THUỐC
+===================================================== */
+
+.news-page-header h1 {
+  font-size: 27px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  color: #07549a !important;
+}
+
+.news-page-header p {
+  font-size: 14px !important;
+  line-height: 1.45 !important;
+  color: #6b849c !important;
+}
+
+@media screen and (max-width: 700px) {
+  .news-page-header h1 {
+    font-size: 22px !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    color: #07549a !important;
+  }
+
+  .news-page-header p {
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+    color: #6b849c !important;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .news-page-header h1 {
+    font-size: 20px !important;
+  }
+
+  .news-page-header p {
+    font-size: 11px !important;
+  }
+}

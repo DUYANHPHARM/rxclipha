@@ -1,0 +1,1323 @@
+/* =====================================================
+   ALLERGY PAGE
+===================================================== */
+
+.allergy-page {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  color: #17365f;
+}
+
+
+/* =====================================================
+   PAGE HEADER
+===================================================== */
+
+.allergy-page-header {
+  margin: 0 0 26px;
+}
+
+.allergy-page-header h1 {
+  margin: 0;
+  color: #07549a;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.allergy-page-header p {
+  margin: 8px 0 0;
+  color: #6b849c;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+
+/* =====================================================
+   SEARCH CARD
+===================================================== */
+
+.allergy-search-card {
+  position: relative;
+  width: 100%;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+
+  background: #ffffff;
+  border: 1px solid #d9e5f2;
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 24px rgba(31, 76, 120, 0.06);
+
+  box-sizing: border-box;
+}
+
+.allergy-search-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.allergy-search-title strong {
+  display: block;
+  color: #07549a;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.allergy-search-title span {
+  display: block;
+  margin-top: 3px;
+  color: #6b849c;
+  font-size: 13px;
+}
+
+.allergy-search-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 135px;
+  gap: 10px;
+}
+
+.allergy-search-input {
+  min-width: 0;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 14px;
+
+  border: 2px solid #cbdff2;
+  border-radius: 11px;
+
+  background: #ffffff;
+
+  color: #07549a;
+
+  box-sizing: border-box;
+}
+
+.allergy-search-input svg {
+  flex: 0 0 auto;
+}
+
+.allergy-search-input input {
+  width: 100%;
+  min-width: 0;
+
+  margin: 0 10px;
+
+  border: none;
+  outline: none;
+
+  color: #17365f;
+  background: transparent;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.allergy-search-input input::placeholder {
+  color: #8da2b7;
+  font-weight: 400;
+}
+
+.allergy-search-button {
+  height: 48px;
+
+  border: none;
+  border-radius: 11px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  color: #ffffff;
+  background: linear-gradient(
+    135deg,
+    #0879bd,
+    #1268bd
+  );
+
+  font-size: 14px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 16px rgba(18, 104, 189, 0.2);
+}
+
+.allergy-search-button:hover {
+  transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   SUGGESTIONS
+===================================================== */
+
+.allergy-suggestions {
+  position: absolute;
+
+  left: 22px;
+  right: 167px;
+  top: 94px;
+
+  z-index: 50;
+
+  background: #ffffff;
+
+  border: 1px solid #d6e4f1;
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 14px 30px rgba(15, 55, 90, 0.14);
+}
+
+.allergy-suggestions button {
+  width: 100%;
+
+  padding: 10px 13px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  border: none;
+  border-bottom: 1px solid #edf2f7;
+
+  background: #ffffff;
+
+  color: #07549a;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.allergy-suggestions button:last-child {
+  border-bottom: none;
+}
+
+.allergy-suggestions button:hover {
+  background: #f3f8fd;
+}
+
+.allergy-suggestions button > svg {
+  flex: 0 0 auto;
+}
+
+.allergy-suggestions strong {
+  display: block;
+  font-size: 13px;
+}
+
+.allergy-suggestions small {
+  display: block;
+  margin-top: 2px;
+  color: #8297ac;
+  font-size: 11px;
+}
+
+
+/* =====================================================
+   MAIN GRID
+===================================================== */
+
+.allergy-main-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    390px;
+
+  gap: 18px;
+
+  align-items: start;
+}
+
+
+/* =====================================================
+   MATRIX CARD
+===================================================== */
+
+.allergy-matrix-card {
+  min-width: 0;
+
+  background: #ffffff;
+
+  border: 1px solid #d9e5f2;
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 8px 24px rgba(31, 76, 120, 0.05);
+}
+
+.allergy-card-header {
+  min-height: 70px;
+
+  padding: 14px 17px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  border-bottom: 1px solid #dce8f3;
+
+  box-sizing: border-box;
+}
+
+.allergy-card-header > div:first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.allergy-card-header h2 {
+  margin: 0;
+
+  color: #173d6b;
+
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.allergy-card-header p {
+  margin: 4px 0 0;
+
+  color: #7c91a7;
+
+  font-size: 12px;
+}
+
+.matrix-toggle {
+  flex: 0 0 auto;
+
+  height: 34px;
+
+  padding: 0 11px;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  border: 1px solid #d6e3ef;
+  border-radius: 9px;
+
+  background: #f7fafc;
+
+  color: #516b85;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.matrix-toggle.active {
+  border-color: #6eb5ff;
+  background: #edf7ff;
+  color: #0872c2;
+}
+
+
+/* =====================================================
+   MATRIX TABLE
+===================================================== */
+
+.allergy-table-wrapper {
+  width: 100%;
+
+  overflow: auto;
+
+  max-height: 650px;
+}
+
+.allergy-table {
+  border-collapse: collapse;
+
+  width: max-content;
+  min-width: 100%;
+
+  table-layout: fixed;
+
+  font-size: 10px;
+}
+
+.allergy-table th,
+.allergy-table td {
+  border: 1px solid #d8e0e8;
+}
+
+.allergy-table thead th {
+  height: 92px;
+
+  background: #f8fbfe;
+
+  color: #173d6b;
+
+  font-weight: 700;
+
+  position: sticky;
+  top: 0;
+
+  z-index: 4;
+}
+
+.allergy-table .allergy-corner {
+  width: 105px;
+  min-width: 105px;
+
+  position: sticky;
+  left: 0;
+
+  z-index: 8;
+
+  background: #f5f9fd;
+
+  text-align: left;
+
+  padding: 8px;
+
+  color: #173d6b;
+
+  font-size: 11px;
+}
+
+.allergy-table thead th:not(.allergy-corner) {
+  width: 32px;
+  min-width: 32px;
+  max-width: 32px;
+
+  padding: 0;
+}
+
+.allergy-table thead th span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+
+  white-space: nowrap;
+
+  font-size: 10px;
+}
+
+.allergy-table tbody th {
+  width: 105px;
+  min-width: 105px;
+
+  position: sticky;
+  left: 0;
+
+  z-index: 3;
+
+  padding: 5px 7px;
+
+  background: #ffffff;
+
+  text-align: left;
+
+  color: #234b76;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.allergy-table tbody td {
+  width: 32px;
+  min-width: 32px;
+  height: 25px;
+
+  padding: 0;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  transition:
+    opacity 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.allergy-cell svg {
+  width: 12px;
+  height: 12px;
+
+  color: #526d87;
+
+  stroke-width: 2.8;
+}
+
+.allergy-cell.risk-black {
+  background: #111827;
+}
+
+.allergy-cell.risk-gray {
+  background: #bfc3c8;
+}
+
+.allergy-cell.risk-yellow {
+  background: #f8c53d;
+}
+
+.allergy-cell.risk-red {
+  background: #ef3025;
+}
+
+.allergy-cell.cell-selected {
+  box-shadow:
+    inset 0 0 0 2px #0877d1;
+
+  position: relative;
+  z-index: 2;
+}
+
+.allergy-table th.selected-header {
+  background: #0878d0;
+  color: #ffffff;
+}
+
+.allergy-table th.selected-row-header {
+  background: #0878d0;
+  color: #ffffff;
+}
+
+
+/* =====================================================
+   LEGEND
+===================================================== */
+
+.allergy-legend {
+  padding: 12px 14px;
+
+  border-top: 1px solid #dce8f3;
+
+  background: #fbfdff;
+}
+
+.allergy-legend > strong {
+  display: block;
+
+  margin-bottom: 9px;
+
+  color: #173d6b;
+
+  font-size: 12px;
+}
+
+.legend-list {
+  display: grid;
+
+  grid-template-columns:
+    repeat(5, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.legend-list > div {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.legend-list small {
+  color: #62788f;
+
+  font-size: 9px;
+  line-height: 1.25;
+}
+
+.legend-color {
+  width: 24px;
+  height: 24px;
+
+  flex: 0 0 auto;
+
+  border-radius: 4px;
+}
+
+.legend-color.black {
+  background: #111827;
+}
+
+.legend-color.gray {
+  background: #bfc3c8;
+}
+
+.legend-color.yellow {
+  background: #f8c53d;
+}
+
+.legend-color.red {
+  background: #ef3025;
+}
+
+.legend-check svg {
+  color: #173d6b;
+}
+
+
+/* =====================================================
+   RIGHT RESULTS
+===================================================== */
+
+.allergy-results {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+.allergy-result-card,
+.allergy-alternative-card {
+  background: #ffffff;
+
+  border: 1px solid #d9e5f2;
+
+  border-radius: 16px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 8px 22px rgba(31, 76, 120, 0.05);
+}
+
+
+/* =====================================================
+   RESULT HEADER
+===================================================== */
+
+.result-card-header {
+  min-height: 54px;
+
+  padding: 13px 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #dce8f3;
+
+  background: #f8fbff;
+}
+
+.result-card-header h2 {
+  margin: 0;
+
+  color: #07549a;
+
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.clear-drug-button {
+  width: 30px;
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #eef6ff;
+
+  color: #0875c8;
+
+  cursor: pointer;
+}
+
+
+/* =====================================================
+   EMPTY
+===================================================== */
+
+.result-empty {
+  min-height: 230px;
+
+  padding: 28px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.result-empty svg {
+  color: #8ab6df;
+
+  margin-bottom: 14px;
+}
+
+.result-empty strong {
+  color: #173d6b;
+
+  font-size: 16px;
+}
+
+.result-empty p {
+  margin: 7px 0 0;
+
+  color: #7b91a8;
+
+  font-size: 13px;
+}
+
+
+/* =====================================================
+   RESULT SUMMARY
+===================================================== */
+
+.result-summary {
+  margin: 12px 14px 6px;
+
+  padding: 11px 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  border: 1px solid #ffb6c2;
+  border-radius: 9px;
+
+  background: #fff0f3;
+
+  color: #e22643;
+
+  font-size: 12px;
+}
+
+.risk-result-list {
+  padding: 4px 14px 13px;
+}
+
+.risk-result-item {
+  display: flex;
+  gap: 10px;
+
+  padding: 12px 0;
+
+  border-bottom: 1px solid #edf2f6;
+}
+
+.risk-result-item:last-child {
+  border-bottom: none;
+}
+
+.risk-dot {
+  width: 17px;
+  height: 17px;
+
+  flex: 0 0 auto;
+
+  margin-top: 2px;
+
+  border-radius: 50%;
+}
+
+.risk-dot.red {
+  background: #ef3025;
+}
+
+.risk-dot.yellow {
+  background: #f8b91d;
+}
+
+.risk-dot.gray {
+  background: #aeb5bc;
+}
+
+.risk-result-item strong {
+  display: block;
+
+  color: #173d6b;
+
+  font-size: 13px;
+}
+
+.risk-result-item p {
+  margin: 4px 0 0;
+
+  color: #617a94;
+
+  font-size: 11px;
+
+  line-height: 1.45;
+}
+
+
+/* =====================================================
+   ALTERNATIVES
+===================================================== */
+
+.allergy-alternative-card {
+  padding-bottom: 13px;
+
+  border-color: #9be5c9;
+
+  background: #f4fffa;
+}
+
+.alternative-title {
+  padding: 15px;
+
+  display: flex;
+  gap: 10px;
+
+  border-bottom: 1px solid #ccefe0;
+}
+
+.alternative-icon {
+  width: 31px;
+  height: 31px;
+
+  flex: 0 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #14a86c;
+
+  color: #ffffff;
+}
+
+.alternative-title h2 {
+  margin: 0;
+
+  color: #07915d;
+
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.alternative-title p {
+  margin: 4px 0 0;
+
+  color: #527b6d;
+
+  font-size: 11px;
+
+  line-height: 1.4;
+}
+
+.alternative-list {
+  padding: 12px;
+
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 7px;
+}
+
+.alternative-list button {
+  min-height: 34px;
+
+  padding: 6px 12px;
+
+  border: 1px solid #d4e2ee;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #174e85;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.alternative-list button:hover {
+  border-color: #4ba8e7;
+
+  background: #f2f9ff;
+}
+
+.alternative-empty {
+  padding: 16px;
+
+  color: #739184;
+
+  font-size: 12px;
+
+  text-align: center;
+}
+
+.alternative-note {
+  margin: 0 12px;
+
+  padding: 10px;
+
+  display: flex;
+  gap: 8px;
+
+  border: 1px solid #b9d8f1;
+  border-radius: 9px;
+
+  background: #eff8ff;
+
+  color: #4f718e;
+
+  font-size: 10px;
+
+  line-height: 1.45;
+}
+
+.alternative-note svg {
+  flex: 0 0 auto;
+
+  color: #1680cf;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media screen and (max-width: 1200px) {
+
+  .allergy-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .allergy-results {
+    display: grid;
+
+    grid-template-columns:
+      1fr 1fr;
+
+    align-items: start;
+  }
+
+}
+
+
+@media screen and (max-width: 900px) {
+
+  .allergy-results {
+    grid-template-columns: 1fr;
+  }
+
+  .allergy-card-header {
+    flex-wrap: wrap;
+  }
+
+  .allergy-card-header > div:first-child {
+    width: 100%;
+  }
+
+  .legend-list {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+@media screen and (max-width: 700px) {
+
+  .allergy-page-header {
+    margin-top: 18px;
+    margin-bottom: 18px;
+  }
+
+  .allergy-page-header h1 {
+    font-size: 22px;
+  }
+
+  .allergy-page-header p {
+    font-size: 12px;
+  }
+
+  .allergy-search-card {
+    padding: 16px;
+  }
+
+  .allergy-search-row {
+    grid-template-columns: 1fr;
+  }
+
+  .allergy-search-button {
+    width: 100%;
+  }
+
+  .allergy-suggestions {
+    left: 16px;
+    right: 16px;
+    top: 111px;
+  }
+
+  .allergy-card-header {
+    padding: 13px;
+  }
+
+  .allergy-card-header h2 {
+    font-size: 16px;
+  }
+
+  .matrix-toggle {
+    font-size: 10px;
+  }
+
+  .allergy-table-wrapper {
+    max-height: 560px;
+  }
+
+  .allergy-legend {
+    padding: 12px;
+  }
+
+  .legend-list {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media screen and (max-width: 390px) {
+
+  .allergy-page-header h1 {
+    font-size: 20px;
+  }
+
+  .allergy-page-header p {
+    font-size: 11px;
+  }
+
+  .allergy-search-title strong {
+    font-size: 15px;
+  }
+
+  .allergy-search-title span {
+    font-size: 11px;
+  }
+
+  .allergy-search-input,
+  .allergy-search-button {
+    height: 44px;
+  }
+
+  .result-card-header h2 {
+    font-size: 15px;
+  }
+
+}
+
+
+
+/* =====================================================
+   TÀI LIỆU THAM KHẢO
+===================================================== */
+
+.allergy-reference {
+  margin-top: 14px;
+  padding: 14px 16px;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+
+  border-top: 1px solid #dce8f3;
+
+  box-sizing: border-box;
+}
+
+.allergy-reference-title {
+  flex: 0 0 auto;
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #07549a;
+
+  white-space: nowrap;
+}
+
+.allergy-reference-title svg {
+  width: 21px;
+  height: 21px;
+
+  color: #0878c9;
+
+  stroke-width: 2;
+}
+
+.allergy-reference-title strong {
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.allergy-reference-content {
+  min-width: 0;
+
+  padding-left: 11px;
+
+  border-left: 1px solid #dce8f3;
+}
+
+.allergy-reference-name {
+  color: #526d87;
+
+  font-size: 10px;
+  font-weight: 500;
+
+  line-height: 1.45;
+}
+
+.allergy-reference-doi {
+  margin-top: 3px;
+
+  color: #8298ad;
+
+  font-size: 9px;
+  line-height: 1.3;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media screen and (max-width: 700px) {
+
+  .allergy-reference {
+    margin-top: 12px;
+    padding: 12px;
+
+    gap: 9px;
+  }
+
+  .allergy-reference-title {
+    gap: 5px;
+  }
+
+  .allergy-reference-title svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .allergy-reference-title strong {
+    font-size: 11px;
+  }
+
+  .allergy-reference-content {
+    padding-left: 9px;
+  }
+
+  .allergy-reference-name {
+    font-size: 9px;
+    line-height: 1.4;
+  }
+
+  .allergy-reference-doi {
+    font-size: 8px;
+  }
+
+}
+
+
+
+
+/* =========================================================
+   CHÚ THÍCH MÀU SẮC - 5 DÒNG DỌC
+========================================================= */
+
+.allergy-legend {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 22px 26px;
+}
+
+.allergy-legend > strong {
+  display: block;
+  margin-bottom: 18px;
+
+  color: #214e7b;
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.legend-list {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  box-sizing: border-box;
+}
+
+.legend-list > div {
+  width: 100%;
+  min-height: 34px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  box-sizing: border-box;
+}
+
+/* Ô màu */
+
+.legend-color {
+  width: 28px;
+  height: 28px;
+
+  flex: 0 0 28px;
+
+  display: inline-block;
+
+  border-radius: 6px;
+}
+
+/* Màu */
+
+.legend-color.black {
+  background: #111827;
+}
+
+.legend-color.gray {
+  background: #b8bec6;
+}
+
+.legend-color.yellow {
+  background: #f8c43a;
+}
+
+.legend-color.red {
+  background: #f5322b;
+}
+
+/* Chữ */
+
+.legend-list small {
+  display: block;
+
+  margin: 0;
+
+  color: #627b96;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.2;
+
+  white-space: nowrap;
+}
+
+/* Icon không có nguy cơ */
+
+.legend-list .legend-check {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  width: 100%;
+}
+
+.legend-safe-check {
+  width: 28px;
+  height: 28px;
+
+  flex: 0 0 28px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #16a86b;
+
+  color: #ffffff;
+}
+
+.legend-safe-check svg {
+  width: 13px;
+  height: 13px;
+
+  color: #ffffff;
+
+  stroke-width: 3;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media screen and (max-width: 700px) {
+
+  .allergy-legend {
+    padding: 18px 15px;
+  }
+
+  .allergy-legend > strong {
+    font-size: 15px;
+    margin-bottom: 14px;
+  }
+
+  .legend-list {
+    gap: 10px;
+  }
+
+  .legend-list > div {
+    min-height: 30px;
+    gap: 9px;
+  }
+
+  .legend-color {
+    width: 22px;
+    height: 22px;
+
+    flex-basis: 22px;
+
+    border-radius: 5px;
+  }
+
+  .legend-safe-check {
+    width: 22px;
+    height: 22px;
+
+    flex-basis: 22px;
+  }
+
+  .legend-safe-check svg {
+    width: 10px;
+    height: 10px;
+  }
+
+  .legend-list small {
+    font-size: 10px;
+    line-height: 1.2;
+
+    white-space: nowrap;
+  }
+}

@@ -1149,3 +1149,74 @@
   }
 
 }
+
+/* =====================================================
+   ĐỒNG BỘ TIÊU ĐỀ VỚI TRA CỨU THUỐC
+===================================================== */
+
+.interaction-page .page-header h1 {
+  font-size: 27px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  color: #07549a !important;
+}
+
+.interaction-page .page-header p {
+  font-size: 14px !important;
+  line-height: 1.45 !important;
+  color: #6b849c !important;
+}
+
+@media screen and (max-width: 700px) {
+  .interaction-page .page-header h1 {
+    font-size: 22px !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    color: #07549a !important;
+  }
+
+  .interaction-page .page-header p {
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+    color: #6b849c !important;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .interaction-page .page-header h1 {
+    font-size: 20px !important;
+  }
+
+  .interaction-page .page-header p {
+    font-size: 11px !important;
+  }
+}
+
+
+/* =====================================================
+   TƯƠNG TÁC THUỐC
+   Thu hẹp khối nhập liệu - mở rộng khối kết quả
+===================================================== */
+
+@media screen and (min-width: 1101px) {
+
+  .interaction-page .interaction-grid {
+    display: grid !important;
+
+    grid-template-columns:
+      minmax(0, 0.78fr)
+      minmax(0, 1.22fr) !important;
+
+    gap: 34px !important;
+
+    width: 100% !important;
+  }
+
+  .interaction-page .left-card,
+  .interaction-page .right-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+}
